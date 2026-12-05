@@ -11,9 +11,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.93%",
     "time": 152,
-    "timeDay": 186,
-    "timeWeek": 160,
-    "timeMonth": 150,
+    "timeDay": 143,
+    "timeWeek": 157,
+    "timeMonth": 149,
     "timeYear": 153,
     "dailyMinutesDown": {
       "2025-12-26": 28,
@@ -27,16 +27,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/llm.andyjjrt.cc.ico",
     "slug": "litellm",
     "status": "down",
-    "uptime": "82.57%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "97.92%",
-    "uptimeYear": "82.57%",
-    "time": 625,
-    "timeDay": 264,
-    "timeWeek": 596,
-    "timeMonth": 598,
-    "timeYear": 625,
+    "uptime": "82.43%",
+    "uptimeDay": "86.96%",
+    "uptimeWeek": "98.14%",
+    "uptimeMonth": "97.50%",
+    "uptimeYear": "82.43%",
+    "time": 618,
+    "timeDay": 204,
+    "timeWeek": 518,
+    "timeMonth": 583,
+    "timeYear": 618,
     "dailyMinutesDown": {
       "2026-10-17": 576,
       "2026-10-16": 1440,
@@ -53,7 +53,7 @@
       "2026-10-05": 1440,
       "2026-10-04": 524,
       "2026-11-10": 909,
-      "2026-12-05": 0
+      "2026-12-05": 188
     }
   }
 ]
